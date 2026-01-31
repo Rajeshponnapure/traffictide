@@ -1,0 +1,7 @@
+{
+  "typescript.preferences.quoteStyle": "double",
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.js": "javascript"
+  }
+}
